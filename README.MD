@@ -26,8 +26,8 @@ Um serviço em Go que fornece a temperatura atual para um determinado CEP (Códi
 
 1.  **Clone o repositório:**
     ```bash
-    git clone <URL_DO_SEU_REPOSITORIO>
-    cd <NOME_DA_PASTA>
+    git clone https://github.com/psaraiva/l01
+    cd l01
     ```
 
 2.  **Instale as dependências:**
